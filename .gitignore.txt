@@ -1,0 +1,15 @@
+# Minecraft / Gradle
+GolemPillager/.gradle/
+GolemPillager/build/
+GolemPillager/run/
+GolemPillager/.idea/
+
+# Python
+GolemPillagerAI/venv/
+GolemPillagerAI/__pycache__/
+
+# Memoria generada durante las pruebas
+GolemPillagerAI/memory/*.json
+
+# Archivos temporales
+*.log

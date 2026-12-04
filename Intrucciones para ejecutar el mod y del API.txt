@@ -1,0 +1,43 @@
+## Ejecutar la API de inteligencia artificial
+
+La inteligencia artificial del mod utiliza Python, FastAPI y Uvicorn para comunicarse con Minecraft.
+
+### Requisitos
+
+- Python 3.12
+- Minecraft Java 1.21.1
+- Forge 52.1.20
+
+### Instalación de la API
+
+1. Descargar o clonar el repositorio.
+2. Abrir una terminal dentro de la carpeta `GolemPillagerAI`.
+3. Crear un entorno virtual:
+
+   ```bash
+   python -m venv venv
+   ```
+
+4. Instalar las dependencias:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+### Iniciar el servidor
+
+Ejecutar el siguiente comando desde la carpeta `GolemPillagerAI`:
+
+```bash
+python -m uvicorn main:app --reload
+```
+
+La API estará disponible en:
+
+`http://127.0.0.1:8000`
+
+La documentación interactiva de FastAPI se puede consultar en:
+
+`http://127.0.0.1:8000/docs`
+
+**Importante:** La API debe permanecer ejecutándose mientras se utiliza el mod. Minecraft y la API deben estar en la misma computadora para utilizar la dirección local.
