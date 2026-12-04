@@ -1,0 +1,80 @@
+{
+    "NEAR_0_0_0": {
+        "MELEE": 16.06577270907463,
+        "RANGED": 32.08888647436338,
+        "SHIELD_COUNTER": 11.369874500217158,
+        "BALANCED": 10.370111186221475
+    },
+    "FAR_0_1_0": {
+        "MELEE": 0.0,
+        "RANGED": 4.809239787761527,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "FAR_1_1_0": {
+        "MELEE": 0.0,
+        "RANGED": 0.0,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "FAR_1_1_1": {
+        "MELEE": 0.0,
+        "RANGED": 0.0,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "FAR_0_1_1": {
+        "MELEE": 0.0,
+        "RANGED": 1.7195,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "NEAR_0_1_0": {
+        "MELEE": 0.0,
+        "RANGED": 0.0,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "NEAR_1_0_0": {
+        "MELEE": 0.0,
+        "RANGED": 25.861217473372236,
+        "SHIELD_COUNTER": 9.251909783428513,
+        "BALANCED": 0.0
+    },
+    "FAR_0_0_0": {
+        "MELEE": 0.0,
+        "RANGED": 6.745853602782767,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "FAR_1_0_0": {
+        "MELEE": 0.0,
+        "RANGED": 0.0,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "FAR_0_0_1": {
+        "MELEE": 0.0,
+        "RANGED": 1.355,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "FAR_1_0_1": {
+        "MELEE": 0.0,
+        "RANGED": 0.0,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "NEAR_1_0_1": {
+        "MELEE": 0.0,
+        "RANGED": 0.0,
+        "SHIELD_COUNTER": 0.0,
+        "BALANCED": 0.0
+    },
+    "NEAR_0_0_1": {
+        "MELEE": 2.4235705690636027,
+        "RANGED": 16.740676153166937,
+        "SHIELD_COUNTER": 1.9457050039246164,
+        "BALANCED": 0.0
+    }
+}
